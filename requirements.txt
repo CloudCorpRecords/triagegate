@@ -1,0 +1,2 @@
+# TriageGate has no dependencies. It runs on the Python standard
+# library alone, on purpose: clone, add a key, run.

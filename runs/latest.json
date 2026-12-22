@@ -1,0 +1,97 @@
+{
+  "run_id": "b0e75ec6b7d54c62aeaffaadecfc1c29",
+  "timestamp": "2026-12-22T18:12:10.878803+00:00",
+  "tool": "TriageGate",
+  "session_id": "trs_tDrcU82FY7fZ",
+  "repo": "microsoft/vscode",
+  "owner": "microsoft",
+  "repo_name": "vscode",
+  "recipient": "cloudtheboy@gmail.com",
+  "tools_found": {
+    "github": 100,
+    "gmail": 23
+  },
+  "issue_count": 10,
+  "issues": [
+    {
+      "number": 354561,
+      "title": "Preserve and Resend reasoning_content correctly when interacting with DeepSeek.",
+      "severity": "SEV3",
+      "route": "triage-desk",
+      "labels": []
+    },
+    {
+      "number": 354559,
+      "title": "Agent Host BYOK replaces nonempty reasoning_content with an empty string when text precedes a tool call",
+      "severity": "SEV3",
+      "route": "triage-desk",
+      "labels": []
+    },
+    {
+      "number": 354558,
+      "title": "Cannot choose AI model",
+      "severity": "SEV3",
+      "route": "triage-desk",
+      "labels": [
+        "new release"
+      ]
+    },
+    {
+      "number": 354554,
+      "title": "Do not retire the Local harness until Copilot harness supports integrated-terminal agent access",
+      "severity": "SEV3",
+      "route": "triage-desk",
+      "labels": []
+    },
+    {
+      "number": 354553,
+      "title": "Window control buttons (close, maximize, minimize) disappear after losing window focus on KDE Plasma (X11)",
+      "severity": "SEV3",
+      "route": "triage-desk",
+      "labels": []
+    },
+    {
+      "number": 354552,
+      "title": "Unable to Open Existing Code Files or Create New Files in VS Code Explorer \u2013 Issue Recurring",
+      "severity": "SEV3",
+      "route": "triage-desk",
+      "labels": []
+    },
+    {
+      "number": 354549,
+      "title": "Linux x64: recurring main-process SIGSEGV during GDK event dispatch on VS Code 1.151.1",
+      "severity": "SEV3",
+      "route": "triage-desk",
+      "labels": []
+    },
+    {
+      "number": 354547,
+      "title": "Customizable taskbar icon color/badge per VS Code window",
+      "severity": "SEV3",
+      "route": "triage-desk",
+      "labels": [
+        "feature-request",
+        "workbench-os-integration"
+      ]
+    },
+    {
+      "number": 354545,
+      "title": "Terminal editors restored after closing and reopening a window start in the default directory instead of their own",
+      "severity": "SEV3",
+      "route": "triage-desk",
+      "labels": [
+        "new release"
+      ]
+    },
+    {
+      "number": 354544,
+      "title": "Vulnerability with VSCode Chat addin with accessing user profile folder",
+      "severity": "SEV1",
+      "route": "triage-desk",
+      "labels": []
+    }
+  ],
+  "draft_id": "r836333681311904047",
+  "gate_decision": "DENIED",
+  "sent": false
+}
