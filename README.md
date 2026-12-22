@@ -29,12 +29,12 @@ quiet repo is not a pattern. This one is shaped for the firehose.
    pull requests, which the GitHub list endpoint mixes in.
 4. Classifies each issue the way a triage desk would:
    - **Severity** from the issue's own signals. A regression, crash,
-     data-loss, or security signal in a label or the title is SEV1.
+     data loss, or security signal in a label or the title is SEV1.
      The repo's `bug` label is SEV2. Everything else is SEV3.
    - **Route** from the repo's own area labels (`terminal`,
      `editor`, `debug`, and friends). No area label means the issue
      goes to `triage-desk` for a human first look.
-   - First match wins, and every call is explainable: the digest
+   - First match wins, and every decision is explainable: the digest
      prints the reason next to each issue.
 5. Writes the digest into a **Gmail draft**.
 6. Stops at the approval gate. Sending is externally visible, so a
